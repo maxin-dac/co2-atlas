@@ -6,6 +6,9 @@ rupture de compatibilité = **major** (manuelle). La version courante vit dans
 le fichier [`VERSION`](VERSION) ; les incrémentations sont automatisées par
 les workflows GitHub Actions `data-refresh.yml` et `version-bump.yml`.
 
+## [1.3.1] — 2026-11-29
+- fix: remove unnecessary blank lines in multiple scripts for cleaner code
+
 ## [1.3.0] — 2026-11-29
 - Fiche pays : 7 indicateurs — part mondiale des émissions (%) et pic historique en Mt ajoutés aux cinq existants (rangées 4 + 3) ; tableau comparatif et export CSV enrichis ; dossier powerbi/ dédié au dashboard Power BI avec guide de branchement des sources.
 
