@@ -1,0 +1,48 @@
+name: Version bump
+
+
+on:
+  push:
+    branches: [main]
+
+concurrency:
+  group: version-bump
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  bump:
+    name: Increment patch version and tag
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bump patch version, update CHANGELOG and tag
+        env:
+          COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Premier push du dépôt : aucun tag v* distant -> on étiquette la
+          # version courante sans l'incrémenter (1.0.0 -> tag v1.0.0).
+          if [ -z "$(git ls-remote --tags origin 'refs/tags/v*')" ]; then
+            NEW=$(cat VERSION)
+            echo "Premier tag du dépôt : v${NEW} (pas d'incrémentation)."
+          else
+            NEW=$(python scripts/bump_version.py patch --message "$COMMIT_MESSAGE")
+            git add VERSION CHANGELOG.md
+            git commit -m "chore(release): v${NEW} [skip ci]"
+          fi
+
+          git tag -a "v${NEW}" -m "Release v${NEW}"
+          git push origin main --tags

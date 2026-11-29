@@ -1,0 +1,37 @@
+[project]
+name = "co2-atlas"
+dynamic = ["version"]
+description = "Atlas CO2 — application Streamlit bilingue (FR/EN) sur les émissions mondiales et le climat"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = [
+    "streamlit>=1.36",
+    "pandas>=2.0",
+    "plotly>=5.24",
+]
+
+[tool.setuptools.dynamic]
+version = { file = ["VERSION"] }
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+exclude = ["node_modules", ".tmp"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "control: contrôles chiffrés liés au vintage embarqué (exclus du portique de rafraîchissement)",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::FutureWarning",
+]

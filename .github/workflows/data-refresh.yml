@@ -1,0 +1,52 @@
+name: Data refresh
+
+
+on:
+  schedule:
+    - cron: "30 6 2 * *"
+  workflow_dispatch:
+
+concurrency:
+  group: data-refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    name: Collect OWID dataset, validate and release
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Rebuild bundled dataset from the OWID master
+        run: python scripts/build_dataset.py
+
+      - name: Sanity gate (tests, hors contrôles liés au vintage)
+        run: pytest -m "not control"
+
+      - name: Bump minor version, tag and push if the dataset changed
+        run: |
+          set -euo pipefail
+          if ! git status --porcelain -- data | grep -q .; then
+            echo "Aucun changement de données — rien à publier."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          NEW=$(python scripts/bump_version.py minor \
+            --message "Rafraîchissement des données : jeu OWID CO2 reconstruit depuis le master")
+          git add data/co2_owid_lean.csv VERSION CHANGELOG.md
+          git commit -m "chore(data): rafraîchissement OWID CO2 -> v${NEW} [skip ci]"
+          git tag -a "v${NEW}" -m "Rafraîchissement des données v${NEW}"
+          git push origin main --tags

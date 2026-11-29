@@ -1,0 +1,225 @@
+country,pays_fr,iso_code,categorie
+Afghanistan,Afghanistan,AFG,pays
+Albania,Albanie,ALB,pays
+Algeria,Algérie,DZA,pays
+Andorra,Andorre,AND,pays
+Angola,Angola,AGO,pays
+Anguilla,Anguilla,AIA,pays
+Antarctica,Antarctique,ATA,pays
+Antigua and Barbuda,Antigua-et-Barbuda,ATG,pays
+Argentina,Argentine,ARG,pays
+Armenia,Arménie,ARM,pays
+Aruba,Aruba,ABW,pays
+Australia,Australie,AUS,pays
+Austria,Autriche,AUT,pays
+Azerbaijan,Azerbaïdjan,AZE,pays
+Bahamas,Bahamas,BHS,pays
+Bahrain,Bahreïn,BHR,pays
+Bangladesh,Bangladesh,BGD,pays
+Barbados,Barbade,BRB,pays
+Belarus,Biélorussie,BLR,pays
+Belgium,Belgique,BEL,pays
+Belize,Belize,BLZ,pays
+Benin,Bénin,BEN,pays
+Bermuda,Bermudes,BMU,pays
+Bhutan,Bhoutan,BTN,pays
+Bolivia,Bolivie,BOL,pays
+Bonaire Sint Eustatius and Saba,"Bonaire, Saint-Eustache et Saba",BES,pays
+Bosnia and Herzegovina,Bosnie-Herzégovine,BIH,pays
+Botswana,Botswana,BWA,pays
+Brazil,Brésil,BRA,pays
+British Virgin Islands,Îles Vierges britanniques,VGB,pays
+Brunei,Brunei,BRN,pays
+Bulgaria,Bulgarie,BGR,pays
+Burkina Faso,Burkina Faso,BFA,pays
+Burundi,Burundi,BDI,pays
+Cambodia,Cambodge,KHM,pays
+Cameroon,Cameroun,CMR,pays
+Canada,Canada,CAN,pays
+Cape Verde,Cap-Vert,CPV,pays
+Central African Republic,République centrafricaine,CAF,pays
+Chad,Tchad,TCD,pays
+Chile,Chili,CHL,pays
+China,Chine,CHN,pays
+Christmas Island,Île Christmas,CXR,pays
+Colombia,Colombie,COL,pays
+Comoros,Comores,COM,pays
+Congo,Congo,COG,pays
+Cook Islands,Îles Cook,COK,pays
+Costa Rica,Costa Rica,CRI,pays
+Cote d'Ivoire,Côte d'Ivoire,CIV,pays
+Croatia,Croatie,HRV,pays
+Cuba,Cuba,CUB,pays
+Curacao,Curaçao,CUW,pays
+Cyprus,Chypre,CYP,pays
+Czechia,Tchéquie,CZE,pays
+Democratic Republic of Congo,République démocratique du Congo,COD,pays
+Denmark,Danemark,DNK,pays
+Djibouti,Djibouti,DJI,pays
+Dominica,Dominique,DMA,pays
+Dominican Republic,République dominicaine,DOM,pays
+East Timor,Timor oriental,TLS,pays
+Ecuador,Équateur,ECU,pays
+Egypt,Égypte,EGY,pays
+El Salvador,Salvador,SLV,pays
+Equatorial Guinea,Guinée équatoriale,GNQ,pays
+Eritrea,Érythrée,ERI,pays
+Estonia,Estonie,EST,pays
+Eswatini,Eswatini,SWZ,pays
+Ethiopia,Éthiopie,ETH,pays
+Faroe Islands,Îles Féroé,FRO,pays
+Fiji,Fidji,FJI,pays
+Finland,Finlande,FIN,pays
+France,France,FRA,pays
+French Guiana,Guyane française,GUF,pays
+French Polynesia,Polynésie française,PYF,pays
+Gabon,Gabon,GAB,pays
+Gambia,Gambie,GMB,pays
+Georgia,Géorgie,GEO,pays
+Germany,Allemagne,DEU,pays
+Ghana,Ghana,GHA,pays
+Greece,Grèce,GRC,pays
+Greenland,Groenland,GRL,pays
+Grenada,Grenade,GRD,pays
+Guadeloupe,Guadeloupe,GLP,pays
+Guatemala,Guatemala,GTM,pays
+Guinea,Guinée,GIN,pays
+Guinea-Bissau,Guinée-Bissau,GNB,pays
+Guyana,Guyana,GUY,pays
+Haiti,Haïti,HTI,pays
+Honduras,Honduras,HND,pays
+Hong Kong,Hong Kong,HKG,pays
+Hungary,Hongrie,HUN,pays
+Iceland,Islande,ISL,pays
+India,Inde,IND,pays
+Indonesia,Indonésie,IDN,pays
+Iran,Iran,IRN,pays
+Iraq,Irak,IRQ,pays
+Ireland,Irlande,IRL,pays
+Israel,Israël,ISR,pays
+Italy,Italie,ITA,pays
+Jamaica,Jamaïque,JAM,pays
+Japan,Japon,JPN,pays
+Jordan,Jordanie,JOR,pays
+Kazakhstan,Kazakhstan,KAZ,pays
+Kenya,Kenya,KEN,pays
+Kiribati,Kiribati,KIR,pays
+Kuwait,Koweït,KWT,pays
+Kyrgyzstan,Kirghizistan,KGZ,pays
+Laos,Laos,LAO,pays
+Latvia,Lettonie,LVA,pays
+Lebanon,Liban,LBN,pays
+Lesotho,Lesotho,LSO,pays
+Liberia,Libéria,LBR,pays
+Libya,Libye,LBY,pays
+Liechtenstein,Liechtenstein,LIE,pays
+Lithuania,Lituanie,LTU,pays
+Luxembourg,Luxembourg,LUX,pays
+Macao,Macao,MAC,pays
+Madagascar,Madagascar,MDG,pays
+Malawi,Malawi,MWI,pays
+Malaysia,Malaisie,MYS,pays
+Maldives,Maldives,MDV,pays
+Mali,Mali,MLI,pays
+Malta,Malte,MLT,pays
+Marshall Islands,Îles Marshall,MHL,pays
+Martinique,Martinique,MTQ,pays
+Mauritania,Mauritanie,MRT,pays
+Mauritius,Maurice,MUS,pays
+Mayotte,Mayotte,MYT,pays
+Mexico,Mexique,MEX,pays
+Micronesia (country),Micronésie (États fédérés de),FSM,pays
+Moldova,Moldavie,MDA,pays
+Monaco,Monaco,MCO,pays
+Mongolia,Mongolie,MNG,pays
+Montenegro,Monténégro,MNE,pays
+Montserrat,Montserrat,MSR,pays
+Morocco,Maroc,MAR,pays
+Mozambique,Mozambique,MOZ,pays
+Myanmar,Myanmar,MMR,pays
+Namibia,Namibie,NAM,pays
+Nauru,Nauru,NRU,pays
+Nepal,Népal,NPL,pays
+Netherlands,Pays-Bas,NLD,pays
+New Caledonia,Nouvelle-Calédonie,NCL,pays
+New Zealand,Nouvelle-Zélande,NZL,pays
+Nicaragua,Nicaragua,NIC,pays
+Niger,Niger,NER,pays
+Nigeria,Nigeria,NGA,pays
+Niue,Niue,NIU,pays
+North Korea,Corée du Nord,PRK,pays
+North Macedonia,Macédoine du Nord,MKD,pays
+Norway,Norvège,NOR,pays
+Oman,Oman,OMN,pays
+Pakistan,Pakistan,PAK,pays
+Palau,Palaos,PLW,pays
+Palestine,Palestine,PSE,pays
+Panama,Panama,PAN,pays
+Papua New Guinea,Papouasie-Nouvelle-Guinée,PNG,pays
+Paraguay,Paraguay,PRY,pays
+Peru,Pérou,PER,pays
+Philippines,Philippines,PHL,pays
+Poland,Pologne,POL,pays
+Portugal,Portugal,PRT,pays
+Qatar,Qatar,QAT,pays
+Reunion,La Réunion,REU,pays
+Romania,Roumanie,ROU,pays
+Russia,Russie,RUS,pays
+Rwanda,Rwanda,RWA,pays
+Saint Helena,Sainte-Hélène,SHN,pays
+Saint Kitts and Nevis,Saint-Kitts-et-Nevis,KNA,pays
+Saint Lucia,Sainte-Lucie,LCA,pays
+Saint Pierre and Miquelon,Saint-Pierre-et-Miquelon,SPM,pays
+Saint Vincent and the Grenadines,Saint-Vincent-et-les-Grenadines,VCT,pays
+Samoa,Samoa,WSM,pays
+San Marino,Saint-Marin,SMR,pays
+Sao Tome and Principe,Sao Tomé-et-Principe,STP,pays
+Saudi Arabia,Arabie saoudite,SAU,pays
+Senegal,Sénégal,SEN,pays
+Serbia,Serbie,SRB,pays
+Seychelles,Seychelles,SYC,pays
+Sierra Leone,Sierra Leone,SLE,pays
+Singapore,Singapour,SGP,pays
+Sint Maarten (Dutch part),Sint Maarten (partie néerlandaise),SXM,pays
+Slovakia,Slovaquie,SVK,pays
+Slovenia,Slovénie,SVN,pays
+Solomon Islands,Îles Salomon,SLB,pays
+Somalia,Somalie,SOM,pays
+South Africa,Afrique du Sud,ZAF,pays
+South Korea,Corée du Sud,KOR,pays
+South Sudan,Soudan du Sud,SSD,pays
+Spain,Espagne,ESP,pays
+Sri Lanka,Sri Lanka,LKA,pays
+Sudan,Soudan,SDN,pays
+Suriname,Suriname,SUR,pays
+Sweden,Suède,SWE,pays
+Switzerland,Suisse,CHE,pays
+Syria,Syrie,SYR,pays
+Taiwan,Taïwan,TWN,pays
+Tajikistan,Tadjikistan,TJK,pays
+Tanzania,Tanzanie,TZA,pays
+Thailand,Thaïlande,THA,pays
+Togo,Togo,TGO,pays
+Tonga,Tonga,TON,pays
+Trinidad and Tobago,Trinité-et-Tobago,TTO,pays
+Tunisia,Tunisie,TUN,pays
+Turkey,Turquie,TUR,pays
+Turkmenistan,Turkménistan,TKM,pays
+Turks and Caicos Islands,Îles Turques-et-Caïques,TCA,pays
+Tuvalu,Tuvalu,TUV,pays
+Uganda,Ouganda,UGA,pays
+Ukraine,Ukraine,UKR,pays
+United Arab Emirates,Émirats arabes unis,ARE,pays
+United Kingdom,Royaume-Uni,GBR,pays
+United States,États-Unis,USA,pays
+Uruguay,Uruguay,URY,pays
+Uzbekistan,Ouzbékistan,UZB,pays
+Vanuatu,Vanuatu,VUT,pays
+Vatican,Vatican,VAT,pays
+Venezuela,Venezuela,VEN,pays
+Vietnam,Vietnam,VNM,pays
+Wallis and Futuna,Wallis-et-Futuna,WLF,pays
+World,Monde,,monde
+Yemen,Yémen,YEM,pays
+Zambia,Zambie,ZMB,pays
+Zimbabwe,Zimbabwe,ZWE,pays
