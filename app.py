@@ -8,7 +8,6 @@ import streamlit as st
 from co2_atlas import config
 from co2_atlas.layout import footer, inject_css, render_sidebar
 
-
 BUILDERS: dict[str, tuple[str, str, bool]] = {
     "overview": ("app_pages/overview.py", ":material/home:", True),
     "map": ("app_pages/map.py", ":material/public:", False),

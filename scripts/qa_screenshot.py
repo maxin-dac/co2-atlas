@@ -42,7 +42,7 @@ def main() -> None:
             path = shot(page, url, wait)
             print(f"capture {name}: {path}")
 
-        
+
         page.goto(BASE + "/", wait_until="networkidle")
         time.sleep(5.2)
         page.screenshot(path=str(REPO / "docs" / "screenshot.png"), full_page=True)

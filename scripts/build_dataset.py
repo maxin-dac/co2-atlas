@@ -10,8 +10,7 @@ import pandas as pd
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO))
 
-from co2_atlas.config import OWID_CO2_MASTER_URL 
-
+from co2_atlas.config import OWID_CO2_MASTER_URL  # noqa: E402
 
 KEEP_COLUMNS: list[str] = [
     "country", "iso_code", "year", "population",
@@ -30,7 +29,7 @@ def build(source: str | Path) -> pd.DataFrame:
         raise SystemExit(f"Colonnes absentes de la source : {missing}")
 
     iso = df["iso_code"].fillna("").astype(str)
-    is_country = iso.str.len() == 3  
+    is_country = iso.str.len() == 3
     keep_mask = (df["country"] == "World") | is_country
     lean = df.loc[keep_mask, KEEP_COLUMNS].copy()
 

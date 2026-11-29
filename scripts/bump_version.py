@@ -8,13 +8,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from co2_atlas import versioning 
+from co2_atlas import versioning
 
 REPO = Path(__file__).resolve().parents[1]
 
 
 def main(argv: list[str] | None = None) -> None:
-    
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("level", choices=versioning.DEFAULT_MESSAGES.keys(),
                         help="niveau d'incrémentation (major / minor / patch)")
