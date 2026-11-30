@@ -10,6 +10,7 @@ Interface bilingue 🇫🇷/🇬🇧 · 223 pays et territoires · 7 vues intera
 
 <p align="left">
   <img src="https://img.shields.io/badge/Power%20BI-Jumeau%20reporting-F2C811?style=flat&logo=powerbi&logoColor=white" alt="Power BI" />
+  <a href="https://github.com/maxin-dac/co2-atlas/tags"><img src="https://img.shields.io/github/v/tag/maxin-dac/co2-atlas?label=version&logo=github" alt="Version actuelle" /></a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Streamlit-1.49%2B-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/pandas-2.x-150458?style=flat&logo=pandas&logoColor=white" alt="pandas" />
@@ -44,7 +45,7 @@ Atlas CO2 permet d'explorer, à l'échelle mondiale et nationale (223 pays et te
 
 | Repère | Axe d'analyse | Contenu |
 | --- | --- | --- |
-| 01 | Volume mondial et historique | Émissions annuelles de CO2 fossile (Mt) de 1750 à 2025, cumul historique, repères clés (Révolution industrielle, boom d'après-guerre, creux COVID-19) |
+| 01 | Volume mondial et historique | Émissions annuelles de CO2 fossile (Mt) de 1750 à 2025, cumul historique, repères clés (Grande Dépression, fin de la guerre, chocs pétroliers, transition post-soviétique, crise financière, COVID-19) |
 | 02 | Intensité par habitant | Émissions par habitant (tCO2/hab.) et comparaison des classements en volume brut vs intensité démographique |
 | 03 | Mix énergétique | Décomposition par source fossile et industrielle : charbon, pétrole, gaz naturel, ciment, torchage et autre industrie |
 | 04 | Climat et température | Anomalies thermiques mondiales (HadCRUT5, NOAA NCEI, réf. 1861–1890) et séries de température nationale CRU-CY depuis 1850 |

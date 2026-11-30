@@ -10,6 +10,7 @@ Bilingual interface 🇫🇷/🇬🇧 · 223 countries & territories · 7 intera
 
 <p align="left">
   <img src="https://img.shields.io/badge/Power%20BI-Reporting%20Twin-F2C811?style=flat&logo=powerbi&logoColor=white" alt="Power BI" />
+  <a href="https://github.com/maxin-dac/co2-atlas/tags"><img src="https://img.shields.io/github/v/tag/maxin-dac/co2-atlas?label=version&logo=github" alt="Current version" /></a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Streamlit-1.49%2B-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/pandas-2.x-150458?style=flat&logo=pandas&logoColor=white" alt="pandas" />
@@ -44,7 +45,7 @@ Atlas CO2 lets users explore two and a half centuries of fossil CO2 emissions ac
 
 | Ref | Analytical Axis | Content |
 | --- | --- | --- |
-| 01 | Global volume & history | Annual fossil CO2 emissions (Mt) from 1750 to 2025, cumulative totals, key historical milestones (Industrial Revolution, post-war boom, COVID-19 dip) |
+| 01 | Global volume & history | Annual fossil CO2 emissions (Mt) from 1750 to 2025, cumulative totals, key historical milestones (Great Depression, end of WWII, oil-crisis recessions, post-Soviet transition, financial crisis, COVID-19 dip) |
 | 02 | Per-capita intensity | Emissions per inhabitant (tCO2/capita) and comparison between total volume rank and per-capita rank |
 | 03 | Energy mix | Breakdown by fossil and industrial source: coal, oil, natural gas, cement, flaring, and other industry |
 | 04 | Climate & temperature | Global temperature anomalies (HadCRUT5, NOAA NCEI, 1861–1890 baseline) and national CRU-CY surface temperature series since 1850 |

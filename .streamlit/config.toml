@@ -12,5 +12,7 @@ toolbarMode = "viewer"
 
 [server]
 headless = true
+# Preserve sessions through temporary browser/network disconnects.
+disconnectedSessionTTL = 1800
 # Sert le dossier static/ (polices auto-hébergées : Inter et Space Grotesk)
 enableStaticServing = true

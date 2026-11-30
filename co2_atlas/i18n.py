@@ -85,7 +85,13 @@ TR: dict[str, dict[str, str]] = {
         "overview.fig_history": "Émissions mondiales de CO2 fossile",
         "overview.fig_fuels": "Émissions mondiales par combustible",
         "overview.ann_1850": "Révolution industrielle",
+        "overview.ann_1932": "Grande Dépression",
+        "overview.ann_1945": "Fin de la guerre",
         "overview.ann_1950": "Boom d'après-guerre",
+        "overview.ann_1975": "Récession après le choc pétrolier de 1973",
+        "overview.ann_1982": "Récession mondiale 1980–82",
+        "overview.ann_1992": "Transition post-soviétique",
+        "overview.ann_2009": "Crise financière mondiale",
         "overview.ann_2020": "Creux COVID-19",
         "overview.note_read": (
             "Les émissions mondiales restent modestes jusqu'au milieu du XXᵉ "
@@ -369,7 +375,13 @@ TR: dict[str, dict[str, str]] = {
         "overview.fig_history": "Global fossil CO2 emissions",
         "overview.fig_fuels": "Global emissions by fuel",
         "overview.ann_1850": "Industrial revolution",
+        "overview.ann_1932": "Great Depression",
+        "overview.ann_1945": "End of WWII",
         "overview.ann_1950": "Post-war boom",
+        "overview.ann_1975": "1973 oil crisis recession",
+        "overview.ann_1982": "1980–82 global recession",
+        "overview.ann_1992": "Post-Soviet transition",
+        "overview.ann_2009": "Global financial crisis",
         "overview.ann_2020": "COVID-19 dip",
         "overview.note_read": (
             "Global emissions stayed modest until the mid-20th century, then "

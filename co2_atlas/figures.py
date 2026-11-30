@@ -224,9 +224,18 @@ def fig_world_history(world: pd.DataFrame, lang: str) -> go.Figure:
     ))
     fig.update_layout(_base_layout(t(lang, "axis.mt"), lang))
 
-    marks = [(1850, "overview.ann_1850", 44), (1950, "overview.ann_1950", 44),
-             (2020, "overview.ann_2020", -50)]
-    for year, key, ay in marks:
+    marks = [
+        (1850, "overview.ann_1850", 0, 44),
+        (1932, "overview.ann_1932", 0, -48),
+        (1945, "overview.ann_1945", -22, 82),
+        (1950, "overview.ann_1950", 0, 44),
+        (1975, "overview.ann_1975", -20, -56),
+        (1982, "overview.ann_1982", 24, 64),
+        (1992, "overview.ann_1992", 0, -58),
+        (2009, "overview.ann_2009", 0, 54),
+        (2020, "overview.ann_2020", 0, -50),
+    ]
+    for year, key, ax, ay in marks:
         y = world.loc[world["year"] == year, "co2"]
         if len(y):
             fig.add_annotation(
@@ -235,7 +244,7 @@ def fig_world_history(world: pd.DataFrame, lang: str) -> go.Figure:
                 showarrow=True, arrowhead=0, arrowsize=0.6,
                 arrowcolor=config.MUTED, arrowwidth=1,
                 font={"size": 11, "color": config.MUTED},
-                ax=0, ay=ay,
+                ax=ax, ay=ay,
             )
     _apply_ticks(fig, lang, 0, float(world["co2"].max()))
     return fig

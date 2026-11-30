@@ -23,6 +23,32 @@ def test_fig_world_history_and_fuels() -> None:
         assert isinstance(fuels, go.Figure) and len(fuels.data) == len(config.FUEL_COLUMNS)
 
 
+def test_fig_world_history_marks_historical_dips_in_both_languages() -> None:
+    expected = {
+        "fr": {
+            1932: "Grande Dépression",
+            1945: "Fin de la guerre",
+            1975: "Récession après le choc pétrolier de 1973",
+            1982: "Récession mondiale 1980–82",
+            1992: "Transition post-soviétique",
+            2009: "Crise financière mondiale",
+        },
+        "en": {
+            1932: "Great Depression",
+            1945: "End of WWII",
+            1975: "1973 oil crisis recession",
+            1982: "1980–82 global recession",
+            1992: "Post-Soviet transition",
+            2009: "Global financial crisis",
+        },
+    }
+
+    for lang, expected_marks in expected.items():
+        annotations = figures.fig_world_history(data.world_series(), lang).layout.annotations
+        texts_by_year = {int(annotation.x): annotation.text for annotation in annotations}
+        assert {year: texts_by_year[year] for year in expected_marks} == expected_marks
+
+
 def test_fig_top_emitters_and_per_capita() -> None:
     for lang in LANGS:
         emitters = figures.fig_top_emitters(
