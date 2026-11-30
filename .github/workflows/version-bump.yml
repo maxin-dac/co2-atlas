@@ -11,6 +11,7 @@ concurrency:
 
 permissions:
   contents: write
+  releases: write
 
 jobs:
   bump:
@@ -46,3 +47,14 @@ jobs:
 
           git tag -a "v${NEW}" -m "Release v${NEW}"
           git push origin main --tags
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          NEW=$(cat VERSION)
+          gh release create "v${NEW}" \
+            --title "v${NEW}" \
+            --generate-notes \
+            --verify-tag
