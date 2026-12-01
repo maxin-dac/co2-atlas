@@ -27,6 +27,7 @@ Interface bilingue 🇫🇷/🇬🇧 · 223 pays et territoires · 7 vues intera
 
 - [Objet de l'application](#objet-de-lapplication)
 - [Sept vues d'analyse](#sept-vues-danalyse)
+- [Analyse exploratoire des données (EDA)](#analyse-exploratoire-des-données-eda)
 - [Provenance des données](#provenance-des-données)
 - [Principes méthodologiques](#principes-méthodologiques)
 - [Limites assumées](#limites-assumées)
@@ -60,6 +61,13 @@ Atlas CO2 permet d'explorer, à l'échelle mondiale et nationale (223 pays et te
 - **Mix énergétique** (`mix`) — répartition par combustible (charbon, pétrole, gaz, ciment, torchage, autre industrie) à l'échelle mondiale ou par pays.
 - **Climat** (`climate`) — évolution des anomalies de température globale (HadCRUT5, NOAA NCEI) depuis 1850.
 - **Analyse pays** (`country`) — fiche détaillée du premier pays sélectionné (CO2, par habitant, part mondiale, rang volume, rang par habitant, pic historique, année du pic), trajectoires comparées, tableau récapitulatif exportable en CSV et températures locales CRU-CY.
+
+## Analyse exploratoire des données (EDA)
+
+Le projet comprend également un notebook Jupyter et son export PDF pour approfondir l'analyse exploratoire des données (EDA), en complément du tableau de bord interactif :
+
+- [Ouvrir le notebook Jupyter](jupyternotebook/co2_atlas_analysis.ipynb)
+- [Consulter le notebook au format PDF](<jupyternotebook/co2_atlas_an… - JupyterLab.pdf>)
 
 ## Provenance des données
 
@@ -126,6 +134,7 @@ co2-atlas/
 │   ├── co2_dashboard.pbix  # Rapport Power BI
 │   └── data/               # Tables CSV/XLSX sources pour Power BI
 ├── data/                   # Jeux de données versionnés (CO2 OWID & températures 1850–2025)
+├── jupyternotebook/        # Notebook d'analyse exploratoire et export PDF
 ├── docs/                   # Captures d'écran (aperçu.png, overview.png)
 ├── static/fonts/           # Polices locales (Inter, Space Grotesk)
 ├── assets/                 # Logo de l'application

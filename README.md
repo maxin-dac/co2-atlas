@@ -27,6 +27,7 @@ Bilingual interface 🇫🇷/🇬🇧 · 223 countries & territories · 7 intera
 
 - [Purpose](#purpose)
 - [Seven Analytical Views](#seven-analytical-views)
+- [Exploratory Data Analysis](#exploratory-data-analysis)
 - [Data Sources](#data-sources)
 - [Methodological Principles](#methodological-principles)
 - [Known Limitations](#known-limitations)
@@ -60,6 +61,13 @@ Atlas CO2 lets users explore two and a half centuries of fossil CO2 emissions ac
 - **Energy Mix** (`mix`) — fuel-by-fuel breakdown (coal, oil, gas, cement, flaring, other industry) globally or by country.
 - **Climate** (`climate`) — global temperature anomaly trends (HadCRUT5, NOAA NCEI) since 1850.
 - **Country Analysis** (`country`) — detailed profile for the primary selected country (CO2, per capita, world share, volume rank, per-capita rank, historical peak, peak year), multi-country trajectories, summary table with CSV export, and local CRU-CY temperature series.
+
+## Exploratory Data Analysis
+
+The project also includes a Jupyter notebook and its PDF export for a deeper exploratory data analysis (EDA), complementing the interactive dashboard:
+
+- [Open the Jupyter notebook](jupyternotebook/co2_atlas_analysis.ipynb)
+- [View the notebook PDF](<jupyternotebook/co2_atlas_an… - JupyterLab.pdf>)
 
 ## Data Sources
 
@@ -126,6 +134,7 @@ co2-atlas/
 │   ├── co2_dashboard.pbix  # Power BI report
 │   └── data/               # Source CSV/XLSX tables for Power BI
 ├── data/                   # Versioned datasets (OWID CO2 & temperatures 1850–2025)
+├── jupyternotebook/        # Exploratory data analysis notebook and PDF export
 ├── docs/                   # Screenshots (aperçu.png, overview.png)
 ├── static/fonts/           # Local fonts (Inter, Space Grotesk)
 ├── assets/                 # Application logo
