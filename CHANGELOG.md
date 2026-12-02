@@ -6,6 +6,9 @@ rupture de compatibilité = **major** (manuelle). La version courante vit dans
 le fichier [`VERSION`](VERSION) ; les incrémentations sont automatisées par
 les workflows GitHub Actions `data-refresh.yml` et `version-bump.yml`.
 
+## [1.3.7] — 2026-12-02
+- Merge branch 'main' of https://github.com/maxin-dac/co2-atlas
+
 ## [1.3.6] — 2026-12-02
 - Merge branch 'main' of https://github.com/maxin-dac/co2-atlas
 
