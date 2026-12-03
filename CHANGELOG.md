@@ -6,6 +6,9 @@ rupture de compatibilité = **major** (manuelle). La version courante vit dans
 le fichier [`VERSION`](VERSION) ; les incrémentations sont automatisées par
 les workflows GitHub Actions `data-refresh.yml` et `version-bump.yml`.
 
+## [1.4.0] — 2026-12-03
+- Rafraîchissement des données : jeu OWID CO2 reconstruit depuis le master
+
 ## [1.3.7] — 2026-12-02
 - Merge branch 'main' of https://github.com/maxin-dac/co2-atlas
 
