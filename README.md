@@ -1,10 +1,10 @@
-# 🌍 Atlas CO2
+# Atlas CO2
 
 > Version française : [README.fr.md](README.fr.md)
 
-Bilingual analytical dashboard tracking global fossil CO2 emissions (1750–2025) and climate warming (1850–2025), built on *Our World in Data* / *Global Carbon Budget* series and leading climate observatories.
+Bilingual analytical dashboard tracking global fossil CO2 emissions (1750-2025) and climate warming (1850-2025), built on *Our World in Data* / *Global Carbon Budget* series and leading climate observatories.
 
-Bilingual interface 🇫🇷/🇬🇧 · 223 countries & territories · 7 interactive views · 1750–2025 series · CSV exports · Power BI twin.
+Bilingual interface 🇫🇷/🇬🇧 · 223 countries & territories · 7 interactive views · 1750-2025 series · CSV exports · Power BI twin.
 
 ![overview](docs/overview.png)
 
@@ -26,6 +26,7 @@ Bilingual interface 🇫🇷/🇬🇧 · 223 countries & territories · 7 intera
 ## Table of Contents
 
 - [Purpose](#purpose)
+- [Questions the Project Answers](#questions-the-project-answers)
 - [Seven Analytical Views](#seven-analytical-views)
 - [Exploratory Data Analysis](#exploratory-data-analysis)
 - [Data Sources](#data-sources)
@@ -42,25 +43,39 @@ Bilingual interface 🇫🇷/🇬🇧 · 223 countries & territories · 7 intera
 
 ## Purpose
 
-Atlas CO2 lets users explore two and a half centuries of fossil CO2 emissions across 223 countries and territories alongside observed temperature anomalies since 1850:
+Atlas CO2 brings global fossil CO2 emissions since 1750 and observed climate series since 1850 together in one interface, covering 223 countries and territories. The data come from *Our World in Data* / *Global Carbon Budget*, the Met Office HadCRUT5, NOAA NCEI, and CRU-CY.
 
-| Ref | Analytical Axis | Content |
-| --- | --- | --- |
-| 01 | Global volume & history | Annual fossil CO2 emissions (Mt) from 1750 to 2025, cumulative totals, key historical milestones (Great Depression, end of WWII, oil-crisis recessions, post-Soviet transition, financial crisis, COVID-19 dip) |
-| 02 | Per-capita intensity | Emissions per inhabitant (tCO2/capita) and comparison between total volume rank and per-capita rank |
-| 03 | Energy mix | Breakdown by fossil and industrial source: coal, oil, natural gas, cement, flaring, and other industry |
-| 04 | Climate & temperature | Global temperature anomalies (HadCRUT5, NOAA NCEI, 1861–1890 baseline) and national CRU-CY surface temperature series since 1850 |
-| 05 | Country profile & comparison | Single-row KPI summary for the primary country (7 key metrics) and multi-country comparison (up to 8 countries simultaneously), with CSV export |
+## Questions the Project Answers
+
+**How much CO2 does the world emit, and how have emissions changed?**
+The overview page tracks annual emissions from 1750 to 2025, cumulative emissions since the industrial era, and the events that shaped the global curve: the Great Depression, the end of the Second World War, the oil crises, the post-Soviet transition, the 2008 financial crisis, and the COVID-19 dip in 2020. It also shows how the global fuel mix has changed.
+
+**Which countries emit the most, and how has their weight changed?**
+The world map and the top emitters ranking show, for the selected year, each country's emissions and its share of the global total. Moving through the years shows how the ranking and the weight of major emitters have changed.
+
+**Who are the largest emitters per capita?**
+The per-capita view ranks emissions per inhabitant (in tonnes of CO2 per capita) and sets them against the total volume rank. The countries leading this ranking differ from those dominating in volume, and a one-million-inhabitant threshold prevents micro-states from distorting the comparison.
+
+**Where do a country's emissions come from?**
+The energy mix view breaks emissions down by source (coal, oil, natural gas, cement, flaring, other industry) for the world or for a selected country, over the chosen period. It can also overlay the land-use change trajectory to show its weight.
+
+**How much has the world warmed?**
+The climate view compares the main global temperature anomaly series (HadCRUT5, NOAA NCEI) since 1850 across several baselines, alongside NOAA's estimated absolute temperature.
+
+**What is the situation of a particular country?**
+The country profile brings together current emissions, world share, volume and per-capita ranks, historical peak, and peak year. It compares up to eight countries over time and sets their emission trajectories against observed local temperature (CRU-CY, since 1901).
+
+Views are driven by year, country, or period selectors, and rankings and comparisons can be exported to CSV.
 
 ## Seven Analytical Views
 
-- **Overview** (`overview`) — global summary, 4 key metrics, historical curve since 1750, and stacked fuel breakdown.
-- **World Map** (`map`) — interactive choropleth map configurable by year and metric (total volume or per capita).
-- **Top Emitters** (`emitters`) — ranking of top emitting countries and comparative trajectories over time.
-- **Per Capita** (`per_capita`) — per-inhabitant emissions ranking contrasted with total volume rank.
-- **Energy Mix** (`mix`) — fuel-by-fuel breakdown (coal, oil, gas, cement, flaring, other industry) globally or by country.
-- **Climate** (`climate`) — global temperature anomaly trends (HadCRUT5, NOAA NCEI) since 1850.
-- **Country Analysis** (`country`) — detailed profile for the primary selected country (CO2, per capita, world share, volume rank, per-capita rank, historical peak, peak year), multi-country trajectories, summary table with CSV export, and local CRU-CY temperature series.
+- **Overview** (`overview`): global summary, 4 key metrics, historical curve since 1750, and stacked fuel breakdown.
+- **World Map** (`map`): interactive choropleth map configurable by year and metric (total volume or per capita).
+- **Top Emitters** (`emitters`): ranking of top emitting countries for the selected year and share of the global total.
+- **Per Capita** (`per_capita`): per-inhabitant emissions ranking contrasted with total volume rank.
+- **Energy Mix** (`mix`): fuel-by-fuel breakdown (coal, oil, gas, cement, flaring, other industry) globally or by country.
+- **Climate** (`climate`): global temperature anomaly trends (HadCRUT5, NOAA NCEI) since 1850.
+- **Country Analysis** (`country`): detailed profile for the primary selected country (CO2, per capita, world share, volume rank, per-capita rank, historical peak, peak year), multi-country trajectories, summary table with CSV export, and local CRU-CY temperature series.
 
 ## Exploratory Data Analysis
 
@@ -73,15 +88,15 @@ The project also includes a Jupyter notebook and its PDF export for a deeper exp
 
 | Source | Content |
 | --- | --- |
-| Our World in Data / Global Carbon Budget | Annual fossil CO2 emissions (country & World), per-capita and by fuel, 1750–2025 (`data/co2_owid_lean.csv`) |
-| Met Office HadCRUT5 & NOAA NCEI | Annual global temperature anomaly series, 1850–2025 (`data/temperature_owid_1850_2025.csv`) |
-| CRU-CY (Climatic Research Unit) | National annual mean land-surface temperature series, 1901–2025 |
+| Our World in Data / Global Carbon Budget | Annual fossil CO2 emissions (country & World), per-capita and by fuel, 1750-2025 (`data/co2_owid_lean.csv`) |
+| Met Office HadCRUT5 & NOAA NCEI | Annual global temperature anomaly series, 1850-2025 (`data/temperature_owid_1850_2025.csv`) |
+| CRU-CY (Climatic Research Unit) | National annual mean land-surface temperature series, 1901-2025 |
 
 ## Methodological Principles
 
 - Bundled series cover fossil combustion CO2 (coal, oil, gas), cement, and flaring; land-use change (*LULUCF*) is stored separately in dedicated columns and excluded from default fossil totals.
 - Supra-national aggregates (continents, income groups, non-ISO-3 entities except `World`) are filtered out during lean dataset construction to prevent double-counting in rankings and maps.
-- Missing values are never interpolated: years or countries without published measurements remain absent from calculations and are displayed as `—`.
+- Missing values are never interpolated: years or countries without published measurements remain absent from calculations and are marked with a dash in tables.
 - The interface is fully bilingual (English / French) through a flat, parity-tested translation dictionary (`co2_atlas/i18n.py`).
 
 ## Known Limitations
@@ -133,7 +148,7 @@ co2-atlas/
 ├── powerbi/
 │   ├── co2_dashboard.pbix  # Power BI report
 │   └── data/               # Source CSV/XLSX tables for Power BI
-├── data/                   # Versioned datasets (OWID CO2 & temperatures 1850–2025)
+├── data/                   # Versioned datasets (OWID CO2 & temperatures 1850-2025)
 ├── jupyternotebook/        # Exploratory data analysis notebook and PDF export
 ├── docs/                   # Screenshots (aperçu.png, overview.png)
 ├── static/fonts/           # Local fonts (Inter, Space Grotesk)
@@ -164,11 +179,11 @@ ruff check .
 pytest
 ```
 
-- `tests/test_data.py` — dataset integrity, ISO-3 filtering, rank and world-share calculations.
-- `tests/test_figures.py` — validation of generated Plotly figures.
-- `tests/test_i18n.py` — strict FR/EN key parity and translation completeness.
-- `tests/test_versioning.py` — `VERSION` / `CHANGELOG.md` consistency.
-- `tests/test_app_smoke.py` — `AppTest` smoke tests for navigation, language switching, and all 7 pages.
+- `tests/test_data.py`: dataset integrity, ISO-3 filtering, rank and world-share calculations.
+- `tests/test_figures.py`: validation of generated Plotly figures.
+- `tests/test_i18n.py`: strict FR/EN key parity and translation completeness.
+- `tests/test_versioning.py`: `VERSION` / `CHANGELOG.md` consistency.
+- `tests/test_app_smoke.py`: `AppTest` smoke tests for navigation, language switching, and all 7 pages.
 
 ## Power BI Twin
 
@@ -181,7 +196,7 @@ Alongside the interactive Streamlit app, a Power BI report (`powerbi/co2_dashboa
 | `powerbi/data/` file | Content |
 | --- | --- |
 | `owid_co2_latest_release.csv` | Full CO2 emissions series by country and fuel |
-| `temperature_annual_1850_2025.csv` | Annual temperature anomalies and series 1850–2025 |
+| `temperature_annual_1850_2025.csv` | Annual temperature anomalies and series 1850-2025 |
 | `visualizing_global_CO2_emissions_data_dictionary.xlsx` | Variable dictionary and metadata |
 
 ## Author
